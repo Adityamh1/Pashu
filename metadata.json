@@ -1,0 +1,6 @@
+{
+  "name": "Maharashtra Pashu Bazaar",
+  "description": "महाराष्ट्रतील शेतकरी आणि लोकांसाठी गाय, म्हैस आणि कुत्रे खरेदी-विक्रीचे सोपे व्यासपीठ (कोणत्याही साईन-अपशिवाय).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
