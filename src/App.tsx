@@ -24,7 +24,14 @@ export default function App() {
 
   // Update listings when local listings change
   useEffect(() => {
-    setListings([...localListings, ...SEED_LISTINGS]);
+    const combined = [...localListings, ...SEED_LISTINGS];
+    const uniqueMap = new Map<string, Listing>();
+    combined.forEach((item) => {
+      if (item && item.id) {
+        uniqueMap.set(item.id, item);
+      }
+    });
+    setListings(Array.from(uniqueMap.values()));
     localStorage.setItem('maharashtra_pashu_listings', JSON.stringify(localListings));
   }, [localListings]);
 
